@@ -2,6 +2,8 @@
 ## This tutorial makes you understand the progressive framework Vue with awesome components from Vuetify
 ### When successfully completed you are ready to create your own fascinating Web Applications
 --------------------
+![kanban gif](https://raw.githubusercontent.com/na018/vue_basics_tut/master/assets/boardPreview.gif)
+-----------------------
 ### Contens:
 > * [Excercise 1: _data binidng_](https://github.com/na018/vue_basics_tut/tree/origin/exercise/00_data_binding)
 > * [Excercise 2: _component communication_](https://github.com/na018/vue_basics_tut/tree/origin/exercise/01_components)
